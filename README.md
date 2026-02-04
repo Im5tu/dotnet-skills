@@ -1,6 +1,6 @@
 # dotnet-skills
 
-Agent Skills for .NET development, following the [Agent Skills](https://agentskills.io) open standard.
+Agent Skills for .NET development, following the [Agent Skills](https://agentskills.io/home) open standard.
 
 ## Installation
 
