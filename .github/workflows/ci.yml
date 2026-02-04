@@ -21,6 +21,8 @@ jobs:
 
       - name: Validate skills
         run: |
+          set -euo pipefail
+          shopt -s nullglob
           for skill in skills/*/; do
             echo "Validating $skill"
             skills-ref validate "$skill"
