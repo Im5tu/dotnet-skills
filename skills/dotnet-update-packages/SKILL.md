@@ -85,7 +85,7 @@ This skill applies when the user:
 
 ## Notes
 
-- Requires .NET 8+ SDK for `dotnet package update`
+- Requires .NET 10+ SDK for `dotnet package update`
 - Always use `--project` parameter to update per-project
 - Update in dependency order: leaves first, then dependents
 - Always confirm with user before updating

@@ -105,7 +105,7 @@ Run `dotnet build` and check for AOT warnings.
 
 ## Notes
 
-- Requires .NET 8+
+- Requires .NET 7+ (ASP.NET Core support requires .NET 8+)
 - ASP.NET Core: Use `CreateSlimBuilder()` for optimal size
 - Minimal APIs: Enable Request Delegate Generator (RDG) for optimal AOT performance
 - Eliminate runtime reflection from hot paths; use source generators where reflection would otherwise be required

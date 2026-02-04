@@ -15,7 +15,7 @@ Convert options validation to use the compile-time source generator, enabling AO
 
 - Preparing application for Native AOT compilation
 - Eliminating reflection-based validation overhead
-- Ensuring validation errors surface at compile time rather than runtime
+- Source generation happens at compile time; value validation runs at startup
 - Migrating from `ValidateDataAnnotations()` to source-generated validation
 
 ## Steps
